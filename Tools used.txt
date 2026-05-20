@@ -1,0 +1,6 @@
+1. Kali Linux
+2. Nmap
+3. Netdiscover
+4. Metasploitable2
+5. VMware Workstation
+6. Linux Terminal
